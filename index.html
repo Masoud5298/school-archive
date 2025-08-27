@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>آرشیو هوشمند دانش‌آموزان</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="AI Student Archive - نسخه موبایل با تقویم شمسی و خروجی PDF">
+  <style>body{font-family: Vazirmatn, IRANSans, Arial, Tahoma, sans-serif; margin:0;}</style>
+</head>
+<body>
+  <noscript>برای اجرای برنامه، جاوااسکریپت را فعال کنید.</noscript>
+  <div id="root"></div>
+  <script>
+    // ثبت سرویس‌ورکر برای PWA
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function() {
+        navigator.serviceWorker.register('/sw.js').catch(console.error);
+      });
+    }
+  </script>
+  <script src="main.js"></script>
+</body>
+</html>
